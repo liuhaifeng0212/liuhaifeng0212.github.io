@@ -30,11 +30,9 @@ redirect_from: [/about/, /about.html]
 
 <div class="info-grid grants"><article><div><span class="info-type national">国家级</span><span class="info-role lead">主持</span></div><h3>国家自然科学基金青年基金项目</h3><p>No. 62406146</p></article><article><div><span class="info-type provincial">省级</span><span class="info-role lead">主持</span></div><h3>江苏省高等学校基础科学（自然科学）研究面上项目</h3><p>No. 23KJB520016</p></article><article><div><span class="info-type research">研发</span><span class="info-role member">参与</span></div><h3>基于昇腾的中小学科学教育智能导师关键技术研发</h3><p>江苏省前沿技术研发项目</p></article></div>
 
-## 学科竞赛
+## 学科竞赛与教学成果
 
-<ul class="competition-grid"><li><strong><time>2025</time>全球校园人工智能算法精英大赛 · 算法挑战赛（金融智能体）<span class="award-level national top">国家级一等奖 · 全国第一</span></strong><p>成员：时玉龙、蔡青宇、张婷、张硕、谷奕城</p></li><li><strong><time>2026</time>中国大学生计算机设计大赛<span class="award-level national">国家级二等奖</span></strong><p>《EduClaw：面向教育场景的技能融合智能体平台》｜成员：时玉龙、蔡青宇、贝家悦、吴梓萱、张硕、张婷、王思惠、薛希杰、张宸瑀</p></li><li><strong><time>2026</time>中国机器人及人工智能大赛<span class="award-level provincial">省级三等奖</span></strong><p>SparkClaw：面向智慧教育的多技能协同智能体平台｜成员：张硕、时玉龙、吴雨瞳</p></li><li><strong><time>2025</time>中国大学生计算机设计大赛<span class="award-level national">国家级三等奖</span></strong><p>《CineAI——智能电影推荐系统实验》｜成员：施景耀、李超</p></li></ul>
-
-<a class="paper-view-all canvas-view-all" href="{{ '/students/' | relative_url }}">查看全部学科竞赛</a>
+<a class="paper-view-all canvas-view-all" href="{{ '/students/' | relative_url }}">查看全部学科竞赛与教学成果</a>
 
 ## 荣誉证书
 
