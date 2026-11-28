@@ -29,11 +29,11 @@ switch_url: /
 
 <div class="info-grid grants"><article><div><span class="info-type national">National</span><span class="info-role lead">PI</span></div><h3>NSFC Young Scientists Fund</h3><p>No. 62406146</p></article><article><div><span class="info-type provincial">Provincial</span><span class="info-role lead">PI</span></div><h3>Jiangsu Higher Education Basic Science Research</h3><p>No. 23KJB520016</p></article><article><div><span class="info-type research">R&amp;D</span><span class="info-role member">Participant</span></div><h3>Intelligent Tutor for K–12 Science Education</h3><p>Jiangsu Frontier Technology R&amp;D Project</p></article></div>
 
-## Competitions
+## Competitions & Teaching
 
-<ul class="competition-grid"><li><strong><time>2025</time>Global Campus AI Algorithm Elite Competition · Financial Agent<span class="award-level national top">National 1st · First Place</span></strong><p>Members: Yulong Shi, Qingyu Cai, Ting Zhang, Shuo Zhang, Yicheng Gu</p></li><li><strong><time>2026</time>Chinese Collegiate Computing Competition<span class="award-level national">National 2nd Prize</span></strong><p>EduClaw: skill-fusing agent platform for education｜Members: Yulong Shi, Qingyu Cai, Jiayue Bei, Zixuan Wu, Shuo Zhang, Ting Zhang, Sihui Wang, Xijie Xue, Chenyu Zhang</p></li><li><strong><time>2026</time>China Robotics &amp; AI Competition<span class="award-level provincial">Provincial 3rd Prize</span></strong><p>SparkClaw: multi-skill collaborative agent platform｜Members: Shuo Zhang, Yulong Shi, Yutong Wu</p></li><li><strong><time>2025</time>Chinese Collegiate Computing Competition<span class="award-level national">National 3rd Prize</span></strong><p>CineAI: intelligent film recommendation system｜Members: Jingyao Shi, Chao Li</p></li></ul>
 
-<a class="paper-view-all canvas-view-all" href="{{ '/en/students/' | relative_url }}">View all competitions</a>
+
+<a class="paper-view-all canvas-view-all" href="{{ '/en/students/' | relative_url }}">View all competitions and teaching achievements</a>
 
 ## Honors
 

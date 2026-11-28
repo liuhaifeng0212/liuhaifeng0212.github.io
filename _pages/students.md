@@ -25,6 +25,3 @@ permalink: /students/
 
 <ul class="competition-grid"><li><strong><time>2026</time>融合大模型和学科知识图谱的教学导师智能体设计与实现<span class="award-level campus">校级</span></strong></li><li><strong><time>2026</time>基于大模型的中小学科学教育智能体平台<span class="award-level provincial">省级一般（优秀结项）</span></strong></li></ul>
 
-## 教改成果
-
-<ul class="competition-grid"><li><strong><time>2026</time>面向教育场景问题解决能力培养的《智慧教育技术与应用》课程项目式教学改革实践——以人工智能专业为例<span class="award-level campus">校级</span></strong><p>南京师大学报（自然科学版）（增刊）</p></li></ul>
